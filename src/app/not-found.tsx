@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <main className="grid min-h-screen place-items-center bg-[#171411] p-8 text-center text-[#f1eeea]"><div><p className="eyebrow">AN MỘC INTERIOR</p><h1 className="serif mt-4 text-7xl">404</h1><p className="serif mt-3 text-2xl">Không tìm thấy không gian này.</p><Link className="mt-8 inline-block border border-[#a38a62] px-5 py-3 text-xs uppercase" href="/">Về trang chủ</Link></div></main>}

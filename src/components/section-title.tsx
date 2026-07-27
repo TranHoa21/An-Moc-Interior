@@ -1,0 +1,1 @@
+export function SectionTitle({eyebrow,title,light=false}:{eyebrow:string,title:string,light?:boolean}){return <div className={light?'text-[#f1ece4]':''}><p className="eyebrow">{eyebrow}</p><h2 className="serif mt-3 text-3xl leading-[1.03] md:text-5xl">{title}</h2></div>}

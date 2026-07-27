@@ -1,0 +1,3 @@
+import { PageHero } from '@/components/page-hero'; import { ContentCard } from '@/components/content-card'; import { workItems } from '@/lib/content';
+export const metadata={title:'Dự án | An Mộc Interior'};
+export default function Work(){return <><PageHero eyebrow="Selected works" title="Những không gian được sống." description="Mỗi công trình là một hành trình tìm ra bản sắc riêng của gia chủ." image={workItems[0].image}/><section className="px-7 py-16 md:px-[9%]"><div className="mb-10 flex flex-wrap gap-5 text-[10px] uppercase tracking-wider"><button>All</button><button>Villa</button><button>Penthouse</button><button>House</button></div><div className="grid gap-8 md:grid-cols-2">{workItems.map(i=><ContentCard key={i.slug} item={i} base="/work"/>)}</div></section></>}
