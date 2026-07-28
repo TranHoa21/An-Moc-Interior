@@ -1,7 +1,7 @@
 export type ContentItem = { title:string; slug:string; category:string; excerpt:string; image:string; date?:string; details?:string[] };
 export const materialItems: ContentItem[] = [
   {title:'Gỗ óc chó',slug:'go-oc-cho',category:'Wood',excerpt:'Vẻ đẹp trầm ấm, đường vân mềm mại và độ bền vượt thời gian.',image:'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1500&q=85'},
-  {title:'Đá tự nhiên',slug:'da-tu-nhien',category:'Stone',excerpt:'Mỗi phiến đá mang một cấu trúc nguyên bản, độc nhất cho không gian.',image:'https://images.unsplash.com/photo-1595515106969-1ce29566ff31?auto=format&fit=crop&w=1500&q=85'},
+  //{title:'Đá tự nhiên',slug:'da-tu-nhien',category:'Stone',excerpt:'Mỗi phiến đá mang một cấu trúc nguyên bản, độc nhất cho không gian.',image:'https://images.unsplash.com/photo-1595515106969-1ce29566ff31?auto=format&fit=crop&w=1500&q=85'},
   {title:'Kim loại hoàn thiện',slug:'kim-loai-hoan-thien',category:'Metal',excerpt:'Những điểm nhấn đồng, thép và nhôm được xử lý thủ công tinh xảo.',image:'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1500&q=85'}
 ];
 export const workItems: ContentItem[] = [
